@@ -1,0 +1,8 @@
+{
+  "name": "Vibe",
+  "description": "Find your people. Trust the vibe. A social app focused on authentic connections and trusted networks.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
